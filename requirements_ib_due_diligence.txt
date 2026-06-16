@@ -1,0 +1,6 @@
+# Minimal dependencies for the local keyword-based DD helper
+# Script works with Python standard library only.
+# Optional future enhancements:
+# google-generativeai
+# pypdf
+# python-dotenv
